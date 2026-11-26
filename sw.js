@@ -1,4 +1,4 @@
-const CACHE_NAME = 'letter-w-syc-v1';
+const CACHE_NAME = 'letter-w-syc-v1.2';
 const FILES_TO_CACHE = [
   './',
   './index.html',
